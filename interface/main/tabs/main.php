@@ -451,7 +451,7 @@ $twig = (new TwigContainer(null, $GLOBALS['kernel']))->getTwig();
             ['apps', $_SESSION['app1']]
         );
         if ($rs['app_url'] != "main/main_screen.php") {
-            echo '<iframe name="app1" src="../../' . attr($rs['app_url']) . '"
+            echo '<iframe name="app1" allow="microphone; camera; clipboard-write; autoplay" src="../../' . attr($rs['app_url']) . '"
             style="position: absolute; left: 0; top: 0; height: 100%; width: 100%; border: none;" />';
             $disp_mainBox = 'style="display: none;"';
         }
